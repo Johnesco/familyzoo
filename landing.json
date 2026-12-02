@@ -144,7 +144,7 @@
         "`scenery` blocks taking without any refusal message of your own",
         "Several scenery things sharing one room",
         "Writing descriptions that reward a second look",
-        "`aka` on scenery so EXAMINE FENCE and EXAMINE IRON FENCE both work"
+        "`aka` on scenery, on the `create` line, so EXAMINE FENCE and EXAMINE IRON FENCE both work"
       ]
     },
     "familyzoo-v02": {
@@ -152,7 +152,7 @@
       "features": [
         "`south to the Main Path` — an exit is a property of the room",
         "Exits are declared one way; Chord wires the return trip",
-        "`aka path, gravel path` for synonyms the parser accepts",
+        "`create the Main Path aka path, gravel path` for synonyms the parser accepts",
         "Room descriptions that tell the player where the exits go"
       ]
     },
